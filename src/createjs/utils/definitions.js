@@ -66,7 +66,8 @@ this.createjs = this.createjs||{};
 		UPDATETIMELINE: Symbol('updateTimeline'),
 		SPRITE_COLOR: Symbol('spriteColor'),
 		CACHE_COLOR: Symbol('cacheColor'),
-		WARNING_COLORS: Symbol('warningColors')
+		WARNING_COLORS: Symbol('warningColors'),
+		BITMAPCACHE: Symbol('bitmapCache')
 	};
 
 	createjs.spriteColor = createjs[SYMBOLS.SPRITE_COLOR] = "#FF00FF";
